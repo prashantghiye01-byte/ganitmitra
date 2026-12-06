@@ -1,0 +1,6 @@
+{
+  "name": "गणित मित्र (Math Mitra)",
+  "description": "२ऱ्या व ३ऱ्या वर्गासाठी गणिताचे आनंददायी ॲप - बेरीज, वजाबाकी, पाढे, क्विझ आणि खेळ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
